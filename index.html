@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Portfolio — Akanksha</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#hero">Portfolio</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about"         onclick="closeNav()">About</a></li>
+    <li><a href="#skills"        onclick="closeNav()">Skills</a></li>
+    <li><a href="#projects"      onclick="closeNav()">Projects</a></li>
+    <li><a href="#resume"        onclick="closeNav()">Resume</a></li>
+    <li><a href="#achievements"  onclick="closeNav()">Awards</a></li>
+    <li><a href="#certifications"onclick="closeNav()">Certs</a></li>
+    <li><a href="#experience"    onclick="closeNav()">Experience</a></li>
+    <li><a href="#contact"       onclick="closeNav()">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <p class="hero-greeting">Welcome to my portfolio</p>
+  <h1 class="hero-name">Hi, I'm <span>Akanksha</span></h1>
+  <p class="hero-role">AI/ML Developer &nbsp;•&nbsp; Full Stack Developer &nbsp;•&nbsp; Problem Solver</p>
+  <p class="hero-desc">Computer Science undergraduate passionate about Machine Learning,
+    Generative AI, and scalable web applications. I love building intelligent systems
+    that solve real-world problems.</p>
+  <div class="hero-cta">
+    <a href="#projects" class="btn btn-primary">View My Work</a>
+    <a href="#contact"  class="btn btn-outline">Get in Touch</a>
+  </div>
+  <div class="hero-chevron">&#8964;</div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="section-wrap">
+    <div class="section-label reveal">About Me</div>
+    <h2 class="section-title reveal">Who I Am</h2>
+    <div class="divider reveal"></div>
+    <div class="about-text reveal">
+      <p>I'm Akanksha Yadav, a Computer Science undergraduate passionate about
+         Artificial Intelligence, Machine Learning, and Full Stack Development.
+         I enjoy building intelligent applications that solve real-world problems
+         and create meaningful user experiences.</p>
+      <p>My interests include Machine Learning, Generative AI, NLP, and scalable
+         web development. I have worked on projects like AI-powered attendance
+         systems, health prediction models, and dynamic form builder platforms
+         using technologies such as React, FastAPI, Python, and MERN Stack.</p>
+      <p>I also have a strong foundation in Data Structures &amp; Algorithms,
+         Mathematics Aptitude, and Logical Reasoning, which helps me approach
+         complex problems analytically and build efficient solutions & currently looking for opportunities where I
+         can contribute, learn, and grow as an AI/ML Engineer.</p>
+      
+    </div>
+    <div class="about-stats reveal">
+      <div>
+        <div class="stat-num">9.73</div>
+        <div class="stat-label">Current CGPA</div>
+      </div>
+      <div>
+        <div class="stat-num">AI/ML</div>
+        <div class="stat-label">Machine Learning Enthusiast</div>
+      </div>
+      <div>
+        <div class="stat-num">Aptitude</div>
+        <div class="stat-label">Strong Logical Reasoning &amp; Problem Solving</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ── -->
+<div id="skills" style="border-top:1px solid var(--border); background:var(--bg2);">
+  <div class="section-wrap">
+    <div class="section-label reveal">Toolkit</div>
+    <h2 class="section-title reveal">Skills &amp; Technologies</h2>
+    <p class="section-sub reveal">The tools I use to bring ideas to life.</p>
+    <div class="skills-grid reveal" id="skillsGrid">
+      <div class="skill-card"><div class="skill-icon">🧠</div><div class="skill-name">Deep Learning</div><div class="skill-bar"><div class="skill-fill" style="width:92%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon">📈</div><div class="skill-name">Machine Learning</div><div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon">🔶</div><div class="skill-name">Scikit Learn</div><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon"><i class="fa-brands fa-python"></i></div><div class="skill-name">Python</div><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon"><img src="https://cdn.simpleicons.org/fastapi" alt="FastAPI" width="20"></div><div class="skill-name">FastAPI</div><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon">🤖</div><div class="skill-name">Generative AI</div><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon">💬</div><div class="skill-name">Natural Language Processing</div><div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon"><img src="https://cdn.simpleicons.org/streamlit" alt="Streamlit" width="20"></div><div class="skill-name">Streamlit</div><div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon"><img src="https://cdn.simpleicons.org/pytorch" alt="PyTorch" width="20"></div><div class="skill-name">PyTorch</div><div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon"><i class="fa-brands fa-java"></i></div><div class="skill-name">Java</div><div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon">🐬</div><div class="skill-name">MySQL</div><div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon"><img src="https://cdn.simpleicons.org/supabase" alt="Supabase" width="20"></div><div class="skill-name">Supabase</div><div class="skill-bar"><div class="skill-fill" style="width:83%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon"><img src="https://cdn.simpleicons.org/react" alt="React" width="18"></div><div class="skill-name">MERN Stack</div><div class="skill-bar"><div class="skill-fill" style="width:83%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon"><i class="fa-brands fa-github"></i></div><div class="skill-name">Git / GitHub</div><div class="skill-bar"><div class="skill-fill" style="width:83%"></div></div></div>
+      <div class="skill-card"><div class="skill-icon">🤗</div><div class="skill-name">HuggingFace</div><div class="skill-bar"><div class="skill-fill" style="width:83%"></div></div></div>
+    </div>
+
+    <!-- Show all button — visible only on mobile via CSS -->
+    <button class="skills-toggle-btn" id="skillsToggleBtn" style="display:none">
+      <i class="toggle-icon">▾</i> Show all skills
+    </button>
+  </div>
+</div>
+
+<!-- ── FEATURED PROJECTS ── -->
+<section id="projects">
+  <div class="section-wrap">
+    <div class="section-label reveal">Work</div>
+    <h2 class="section-title reveal">Major Projects</h2>
+    <p class="section-sub reveal">A selection of things I'm proud of — from side experiments to production systems.</p>
+
+    <!-- wrapper for dots positioning -->
+    <div class="projects-slider-wrapper">
+      <div class="projects-grid" id="projectsGrid">
+
+        <div class="project-card reveal">
+          <div class="project-num">01 — 2026</div>
+          <h3 class="project-title">SnapClass</h3>
+          <p class="project-desc">SnapClass is an AI-powered smart classroom platform that automates attendance using face and voice recognition, with role-based dashboards, QR onboarding, and real-time attendance management for teachers and students.</p>
+          <div class="project-tags">
+            <span class="tag">FastAPI</span><span class="tag">Python</span>
+            <span class="tag">Streamlit</span><span class="tag">Supabase</span>
+            <span class="tag">Dlib</span><span class="tag">Librosa</span>
+          </div>
+          <div class="project-links">
+            <a href="https://snap-class-frontend-kappa.vercel.app/" class="project-link">→ Live Demo</a>
+            <a href="https://github.com/AkankshaYadav05/SnapClass" class="project-link">→ GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-num">02 — 2026</div>
+          <h3 class="project-title">Summify AI</h3>
+          <p class="project-desc">Summify AI is an AI-powered summarization platform that generates concise summaries from conversations, documents, links and articles.</p>
+          <div class="project-tags">
+            <span class="tag">FastAPI</span><span class="tag">Transformer</span>
+            <span class="tag">Python</span><span class="tag">HuggingFace</span><span class="tag">NLP</span>
+          </div>
+          <div class="project-links">
+            <!-- <a href="#" class="project-link">→ Live Demo</a>
+            <a href="#" class="project-link">→ GitHub</a> -->
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-num">03 — 2025</div>
+          <h3 class="project-title">FormBuilder</h3>
+          <p class="project-desc">FormBuilder is a dynamic form creation platform that allows users to build, customize, and manage interactive forms with real-time preview and secure response tracking.</p>
+          <div class="project-tags">
+            <span class="tag">MERN Stack</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">REST APIs</span>
+          </div>
+          <div class="project-links">
+            <a href="https://form-builder-frontend-cyan-omega.vercel.app/" class="project-link">→ Live Demo</a>
+            <a href="https://github.com/AkankshaYadav05/Form-Builder" class="project-link">→ GitHub</a>
+          </div>
+        </div>
+
+      </div><!-- /projects-grid -->
+
+      <!-- Swipe hint (mobile only, hidden via CSS on desktop) -->
+      <div class="scroll-hint" id="projectsHint" style="display:none">
+        <span class="scroll-hint-icon">→</span> Swipe to see more projects
+      </div>
+
+      <!-- Dot indicators (shown only on mobile) -->
+      <div class="slider-dots" id="projectsDots">
+        <div class="slider-dot active" data-index="0"></div>
+        <div class="slider-dot"        data-index="1"></div>
+        <div class="slider-dot"        data-index="2"></div>
+      </div>
+
+    </div><!-- /projects-slider-wrapper -->
+  </div>
+</section>
+
+<!-- ── MINOR PROJECTS ── -->
+<section id="minor-projects">
+  <div class="section-wrap">
+    <div class="section-label reveal">Experiments</div>
+    <h2 class="section-title reveal">Minor Projects</h2>
+    <div class="minor-grid" id="minorGrid">
+
+      <div class="minor-card reveal">
+        <div class="minor-card-top">
+          <div class="minor-title">AI Health Predictor</div>
+          <div class="minor-year">2026</div>
+        </div>
+        <div class="minor-desc">AI Health Predictor is an ML-based health risk prediction system that analyzes user health data to generate risk scores, key contributing factors, and personalized recommendations.</div>
+        <div class="minor-tags">
+          <span class="minor-tag">Gradio</span>
+          <span class="minor-tag">HuggingFace Spaces</span>
+          <span class="minor-tag">Google Gemini</span>
+          <span class="minor-tag">Scikit-learn</span>
+        </div>
+        <div class="minor-links">
+          <a href="https://huggingface.co/spaces/Akanksha-05/ai-health-predictor" class="minor-link">→ Live Demo</a>
+        </div>
+      </div>
+
+      <div class="minor-card reveal">
+        <div class="minor-card-top">
+          <div class="minor-title">TourCraft</div>
+          <div class="minor-year">2025</div>
+        </div>
+        <div class="minor-desc">TourCraft is a platform that allows users to create interactive demo tours for websites, helping businesses guide users through features and improve onboarding experience.</div>
+        <div class="minor-tags">
+          <span class="minor-tag">MERN Stack</span>
+          <span class="minor-tag">Tailwind CSS</span>
+        </div>
+        <div class="minor-links">
+          <a href="https://github.com/AkankshaYadav05/TourCraft" class="minor-link">→ GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── EXPERIENCE ── -->
+<section id="experience">
+  <div class="section-wrap">
+    <div class="section-label reveal">Career</div>
+    <h2 class="section-title reveal">Experience</h2>
+    <p class="section-sub reveal">My professional journey — where I've worked and what I've built.</p>
+    <div class="exp-timeline">
+
+      <div class="exp-item reveal">
+        <div class="exp-date">Dec 2025 – Jan 2026</div>
+        <div>
+          <div class="exp-role">Web Development Internship</div>
+          <div class="exp-company">Connektsphere</div>
+          <div class="exp-desc">Developed AI-based features like AI resume builder, question generation systems, secure proctored exams and integrated backend APIs while also improving UI and resolving frontend issues for seamless application functionality.</div>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-date">May 2026 – Jul 2026</div>
+        <div>
+          <div class="exp-role">Open Source Contributor</div>
+          <div class="exp-company">GirlScript Summer of Code</div>
+          <div class="exp-desc">Contributed to open-source projects in GSSoC by improving UI components, fixing issues, and collaborating with developers to enhance project functionality and user experience.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── RESUME ── -->
+<section id="resume">
+  <div class="resume-hero-section">
+    <div class="resume-hero-content reveal">
+      <h2 class="resume-hero-title">Resume</h2>
+      <a href="https://drive.google.com/file/d/1npoXQUjkqm6Nmm_wtt48fT9GE-GXb_E2/view?usp=sharing"
+         class="resume-hero-btn" target="_blank">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+          <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+        </svg>
+        Download Resume PDF
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── ACHIEVEMENTS ── -->
+<section id="achievements">
+  <div class="section-wrap">
+    <div class="section-label reveal">Recognition</div>
+    <h2 class="section-title reveal">Achievements</h2>
+    <p class="section-sub reveal">Milestones, awards, and moments I'm proud of.</p>
+    <div class="achievements-grid" id="achievementsGrid">
+
+      <div class="achievement-card reveal">
+        <div class="achievement-year">2023</div>
+        <div class="achievement-icon">🏆</div>
+        <div class="achievement-title">Acceleration – Apti Arena</div>
+        <div class="achievement-org">WIT Solapur</div>
+        <div class="achievement-desc">1st Rank in Apti Arena (Math Aptitude Competition) – First Year, 2023, organized by WIT Solapur.</div>
+      </div>
+
+      <div class="achievement-card reveal">
+        <div class="achievement-year">2025</div>
+        <div class="achievement-icon">⭐</div>
+        <div class="achievement-title">Naukri Young Turks 2025</div>
+        <div class="achievement-org">Naukri.com</div>
+        <div class="achievement-desc">Ranked in the top 5.5% nationwide, securing 94.54 percentile in Naukri Campus Young Turks 2025.</div>
+      </div>
+
+    </div>
+
+    <!-- Achievement dots (mobile only) -->
+    <div class="slider-dots" id="achievementsDots" style="margin-top:1rem">
+      <div class="slider-dot active" data-index="0"></div>
+      <div class="slider-dot"        data-index="1"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CERTIFICATIONS ── -->
+<section id="certifications">
+  <div class="section-wrap">
+    <div class="section-label reveal">Credentials</div>
+    <h2 class="section-title reveal">Certifications</h2>
+    <p class="section-sub reveal">Verified credentials that back up my expertise in AI/ML &amp; Full Stack development.</p>
+    <div class="certs-list reveal">
+
+      <div class="cert-row">
+        <div class="cert-left"><div>
+          <div class="cert-name">Data Structures &amp; Algorithms (DSA)</div>
+          <div class="cert-issuer">Apna College</div>
+        </div></div>
+        <div class="cert-right"><div class="cert-date">Issued June 2025</div></div>
+      </div>
+
+      <div class="cert-row">
+        <div class="cert-left"><div>
+          <div class="cert-name">MERN Stack Development</div>
+          <div class="cert-issuer">Apna College</div>
+        </div></div>
+        <div class="cert-right"><div class="cert-date">Issued June 2025</div></div>
+      </div>
+
+      <div class="cert-row">
+        <div class="cert-left"><div>
+          <div class="cert-name">Generative AI</div>
+          <div class="cert-issuer">NPTEL</div>
+        </div></div>
+        <div class="cert-right"><div class="cert-date">Issued Nov 2025</div></div>
+      </div>
+
+      <div class="cert-row">
+        <div class="cert-left"><div>
+          <div class="cert-name">Soft Skill Development</div>
+          <div class="cert-issuer">NPTEL</div>
+        </div></div>
+        <div class="cert-right"><div class="cert-date">Issued April 2025</div></div>
+      </div>
+
+      <div class="cert-row">
+        <div class="cert-left"><div>
+          <div class="cert-name">Machine Learning &amp; Python Foundation</div>
+          <div class="cert-issuer">Infosys SpringBoard</div>
+        </div></div>
+        <div class="cert-right"><div class="cert-date">Issued Oct 2025</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<div id="contact">
+  <div class="contact-inner">
+    <div class="section-label reveal">Get In Touch</div>
+    <h2 class="section-title reveal">Let's Work Together</h2>
+    <p class="section-sub reveal">I'm always open to discussing new projects, creative ideas, or opportunities.</p>
+    <div class="social-icons reveal">
+      <a href="mailto:rd.akanksha05@gmail.com" class="social-icon" title="Email">
+        <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      </a>
+      <a href="https://github.com/AkankshaYadav05" class="social-icon" title="GitHub">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/akanksha-yadav-5b635b319/" class="social-icon" title="LinkedIn">
+        <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      </a>
+    </div>
+    <a href="mailto:rd.akanksha05@gmail.com" class="btn btn-primary reveal" style="font-size:.95rem;padding:1rem 2.8rem;">
+      Send Me an Email
+    </a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-copy">© 2026 Akanksha. Designed &amp; built with care.</div>
+  <div class="footer-socials">
+    <a href="https://github.com/AkankshaYadav05">GitHub</a>
+    <a href="https://www.linkedin.com/in/akanksha-yadav-5b635b319/">LinkedIn</a>
+    <a href="mailto:rd.akanksha05@gmail.com">Gmail</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
